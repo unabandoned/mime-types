@@ -1,7 +1,8 @@
 # @unabandoned/mime-types
 
 A maintained fork of [mime-types](https://github.com/jshttp/mime-types).
-It needs Node.js 22.12 or later.
+It needs Node.js 22.12 or later. The code is the same as in 3.0.2 and the commits that
+followed it upstream.
 
 The ultimate javascript content-type utility.
 
