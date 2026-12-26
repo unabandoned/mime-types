@@ -1,5 +1,5 @@
 {
-  "name": "mime-types",
+  "name": "@unabandoned/mime-types",
   "description": "The ultimate javascript content-type utility.",
   "version": "3.0.2",
   "contributors": [
@@ -12,7 +12,10 @@
     "mime",
     "types"
   ],
-  "repository": "jshttp/mime-types",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unabandoned/mime-types.git"
+  },
   "funding": {
     "type": "opencollective",
     "url": "https://opencollective.com/express"
@@ -21,29 +24,27 @@
     "mime-db": "^1.54.0"
   },
   "devDependencies": {
-    "eslint": "8.33.0",
-    "eslint-config-standard": "14.1.1",
-    "eslint-plugin-import": "2.32.0",
-    "eslint-plugin-markdown": "3.0.1",
-    "eslint-plugin-node": "11.1.0",
-    "eslint-plugin-promise": "6.6.0",
-    "eslint-plugin-standard": "4.1.0",
-    "mocha": "10.8.2",
-    "nyc": "15.1.0"
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0"
   },
   "files": [
-    "HISTORY.md",
     "LICENSE",
     "index.js",
     "mimeScore.js"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12"
   },
   "scripts": {
-    "lint": "eslint .",
-    "test": "mocha --reporter spec test/test.js",
-    "test-ci": "nyc --reporter=lcov --reporter=text npm test",
-    "test-cov": "nyc --reporter=html --reporter=text npm test"
+    "test": "node --test test/*.js",
+    "prepare": "git config core.hooksPath .githooks || true"
+  },
+  "bugs": {
+    "url": "https://github.com/unabandoned/mime-types/issues"
+  },
+  "homepage": "https://github.com/unabandoned/mime-types#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }

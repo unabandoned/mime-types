@@ -1,0 +1,27 @@
+schema: 1
+
+package: "@unabandoned/mime-types"
+
+upstream:
+  repo: jshttp/mime-types
+  reason: "no npm release since 3.0.2 in November 2025"
+
+summary: >-
+  Looks up MIME types by file extension, and extensions and charsets by MIME type.
+
+why-forked: >-
+  @unabandoned/send and @unabandoned/url-loader look up content types with it, and
+  upstream had gone a year without a release. The fork runs its tests on node:test
+  and keeps mime-db, the list of types, current.
+
+used-by:
+  - consumer: "@unabandoned/send"
+    purpose: >-
+      sets the Content-Type of the files it streams
+  - consumer: "@unabandoned/url-loader"
+    purpose: >-
+      picks the MIME type of the data URLs it writes
+
+status: active
+
+tags: [http, mime, content-type]

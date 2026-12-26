@@ -1,10 +1,8 @@
-# mime-types
+# @unabandoned/mime-types
 
-[![NPM Version][npm-version-image]][npm-url]
-[![NPM Downloads][npm-downloads-image]][npm-url]
-[![Node.js Version][node-version-image]][node-version-url]
-[![Build Status][ci-image]][ci-url]
-[![Test Coverage][coveralls-image]][coveralls-url]
+A maintained fork of [mime-types](https://github.com/jshttp/mime-types).
+It needs Node.js 22.12 or later. The code is the same as in 3.0.2 and the commits that
+followed it upstream.
 
 The ultimate javascript content-type utility.
 
@@ -13,7 +11,7 @@ Similar to [the `mime@1.x` module](https://www.npmjs.com/package/mime), except:
 - __No fallbacks.__ Instead of naively returning the first available type,
   `mime-types` simply returns `false`, so do
   `var type = mime.lookup('unrecognized') || 'application/octet-stream'`.
-- No `new Mime()` business, so you could do `var lookup = require('mime-types').lookup`.
+- No `new Mime()` business, so you could do `var lookup = require('@unabandoned/mime-types').lookup`.
 - No `.define()` functionality
 - Bug fixes for `.lookup(path)`
 
@@ -26,7 +24,7 @@ This is a [Node.js](https://nodejs.org/en/) module available through the
 [`npm install` command](https://docs.npmjs.com/getting-started/installing-npm-packages-locally):
 
 ```sh
-$ npm install mime-types
+$ npm install @unabandoned/mime-types
 ```
 
 ## Note on MIME Type Data and Semver
@@ -50,7 +48,7 @@ so open a PR there if you'd like to add mime types.
 ## API
 
 ```js
-var mime = require('mime-types')
+var mime = require('@unabandoned/mime-types')
 ```
 
 All functions return `false` if input is invalid or not found.
@@ -114,13 +112,3 @@ A map of extensions by content-type.
 ## License
 
 [MIT](LICENSE)
-
-[ci-image]: https://badgen.net/github/checks/jshttp/mime-types/master?label=ci
-[ci-url]: https://github.com/jshttp/mime-types/actions/workflows/ci.yml
-[coveralls-image]: https://badgen.net/coveralls/c/github/jshttp/mime-types/master
-[coveralls-url]: https://coveralls.io/r/jshttp/mime-types?branch=master
-[node-version-image]: https://badgen.net/npm/node/mime-types
-[node-version-url]: https://nodejs.org/en/download
-[npm-downloads-image]: https://badgen.net/npm/dm/mime-types
-[npm-url]: https://npmjs.org/package/mime-types
-[npm-version-image]: https://badgen.net/npm/v/mime-types
